@@ -150,6 +150,7 @@ defined more broadly.
 
 | Algorithm | Score (%) | Reward | Uses | Interaction | Open Source |
 |:----------|----------:|-------:|:-----|:-----------:|:-----------:|
+| [Pixel Agent](https://github.com/gonultasbu/crafter-pixel-agent) | 94.6±1.8 | 20.2±0.1 | LLM-written program, game source code | 120M | [gonultasbu/crafter-pixel-agent](https://github.com/gonultasbu/crafter-pixel-agent) |
 | [Human](https://en.wikipedia.org/wiki/Human) | 50.5±6.8 | 14.3±2.3 | Life experience | 0 | [crafter_human_dataset](https://archive.org/details/crafter_human_dataset) |
 | [SPRING](https://arxiv.org/pdf/2305.15486.pdf) | 27.3±1.2 | 12.3±0.7 | LLM, scene description, Crafter paper | 0 | ❌ |
 | [Achievement Distillation](https://arxiv.org/pdf/2307.03486.pdf) | 21.8±1.4 | 12.6±0.3 | Reward structure | 1M | [snu-mllab/Achievement-Distillation](https://github.com/snu-mllab/Achievement-Distillation) |
