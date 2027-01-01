@@ -294,6 +294,7 @@ class Zombie(Object):
   def update(self):
     if self.health <= 0:
       self.world.remove(self)
+      return
     dist = self.distance(self.player)
     if dist <= 8 and self.random.uniform() < 0.9:
       self.move(self.toward(self.player, self.random.uniform() < 0.8))
@@ -327,6 +328,7 @@ class Skeleton(Object):
   def update(self):
     if self.health <= 0:
       self.world.remove(self)
+      return
     self.reload = max(0, self.reload - 1)
     dist = self.distance(self.player.pos)
     if dist <= 3:
